@@ -9,3 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "fictional fixture check, nothing is built or tested"
+      - run: sleep 1500
